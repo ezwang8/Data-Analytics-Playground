@@ -59,7 +59,7 @@ A compact reference for syntax encountered in practice. Examples are independent
 | `===` | Strict equality | `3 % 3 === 0` → `true` |
 | `&&` | Logical AND (for Boolean conditions) | `100 >= 100 && 80 >= 80` → `true` |
 
-`rotations % 3` produces a number; `rotations % 3 === 0` produces a Boolean answering whether the rotation count is divisible by three.
+`chargeTurns % 3` produces a number; `chargeTurns % 3 === 0` produces a Boolean answering whether the number of charge turns is divisible by three.
 
 ## 5. Percentages
 
@@ -77,16 +77,16 @@ Keep numeric values for calculations; format them for display. `%` outside quote
 
 ```javascript
 const basePower = 100;
-let rotations = 3;
-let punchPower = basePower + rotations * (basePower / 4); // 175
+let chargeTurns = 3;
+let movePower = basePower + chargeTurns * (basePower / 4); // 175
 ```
 
-Training-only Ripper Cyclotron formula: each rotation adds 25% of original power. Recalculating with `=` is safe to repeat with unchanged inputs. Using `+=` with the cumulative rotation count adds the full bonus again and can double-count it. For incremental updates, add only one rotation's bonus each time.
+Simplified Pokémon battle example (hypothetical move, not an official game mechanic): each charge turn adds 25% of the original move power. Recalculating with `=` is safe to repeat with unchanged inputs. Using `+=` with the cumulative charge-turn count adds the full bonus again and can double-count it. For incremental updates, add only one turn's bonus each time.
 
 ## 7. Browser DOM and CSS
 
 ```javascript
-document.body.innerHTML = "<h1>Shizuku has taken over this website.</h1>";
+document.body.innerHTML = "<h1>Pokémon Stat Explorer</h1>";
 document.body.style.backgroundColor = "lightblue";
 document.body.style.fontFamily = "Arial";
 ```
@@ -115,7 +115,7 @@ pokemon.filter(p => p.attack >= 100);
 | Trap | Correction |
 |---|---|
 | Writing `100%` in arithmetic | Use a proportion or multiply by `100`; append `"%"` for display. |
-| Reading `rotations++` output as the new value | Postfix returns the old value, even though the variable increases. |
+| Reading `chargeTurns++` output as the new value | Postfix returns the old value, even though the variable increases. |
 | Using `>` for “at least” | Use `>=` to include the boundary. |
 | Returning a remainder instead of a Boolean | Compare the remainder with zero using `=== 0`. |
 | Adding a cumulative bonus using `+=` repeatedly | Assign the full derived total using `=` or add only the incremental bonus. |
