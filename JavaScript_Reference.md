@@ -114,9 +114,7 @@ pokemon.filter(p => p.attack >= 100);
 
 | Trap | Correction |
 |---|---|
-| Writing `100%` in arithmetic | Use a proportion or multiply by `100`; append `"%"` for display. |
 | Reading `chargeTurns++` output as the new value | Postfix returns the old value, even though the variable increases. |
-| Using `>` for “at least” | Use `>=` to include the boundary. |
 | Returning a remainder instead of a Boolean | Compare the remainder with zero using `=== 0`. |
 | Adding a cumulative bonus using `+=` repeatedly | Assign the full derived total using `=` or add only the incremental bonus. |
 
