@@ -8,7 +8,7 @@ A compact reference for syntax encountered in practice. Examples are independent
 
 | Syntax | Purpose | Example / result |
 |---|---|---|
-| `console.log(value)` | Explicitly display a value | `console.log("Hello, Shizuku!")` |
+| `console.log(value)` | Explicitly display a value | `console.log("Hello World!")` |
 | `console.table(data)` | Display arrays or objects as a table | `console.table(pokemon)` |
 | Expression alone | Console automatically displays its value (REPL) | `5 + 5` → `10` |
 | `// comment` | Single-line comment | `// Calculate HP` |
