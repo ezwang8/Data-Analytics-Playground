@@ -110,12 +110,4 @@ pokemon.filter(p => p.attack >= 100);
 - `.filter()` returns a new array containing elements that pass a condition.
 - `p => ...` is an arrow function; here it tests one object at a time.
 
-## Day 1 — error log
-
-| Trap | Correction |
-|---|---|
-| Reading `chargeTurns++` output as the new value | Postfix returns the old value, even though the variable increases. |
-| Returning a remainder instead of a Boolean | Compare the remainder with zero using `=== 0`. |
-| Adding a cumulative bonus using `+=` repeatedly | Assign the full derived total using `=` or add only the incremental bonus. |
-
 Future lessons: functions, conditional statements, arrays and objects in depth, loops, data transformations, DOM events and D3. Add new syntax only as it is introduced or practiced.
